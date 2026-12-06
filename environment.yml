@@ -1,0 +1,7 @@
+name: curso5p-snakemake
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - snakemake=9
